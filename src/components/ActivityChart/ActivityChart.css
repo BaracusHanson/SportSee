@@ -1,0 +1,62 @@
+.activity-chart {
+  background: #fbfbfb;
+  border-radius: 5px;
+  padding: 20px 30px;
+}
+
+.activity-chart-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.activity-chart-header h2 {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.activity-chart-legend {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  font-size: 14px;
+  color: #74798c;
+}
+
+.activity-chart-legend li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.dot-black {
+  background: #282d30;
+}
+
+.dot-red {
+  background: #e60000;
+}
+
+.activity-chart-tooltip {
+  background: #e60000;
+  color: #fff;
+  padding: 10px;
+  font-size: 12px;
+  text-align: center;
+}
+
+.activity-chart-tooltip p {
+  margin: 0 0 4px;
+}
+
+.activity-chart-tooltip p:last-child {
+  margin-bottom: 0;
+}

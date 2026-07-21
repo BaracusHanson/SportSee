@@ -1,0 +1,15 @@
+.layout {
+  min-width: 1024px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.layout-body {
+  display: flex;
+  flex: 1;
+}
+
+.layout-body > main {
+  flex: 1;
+}

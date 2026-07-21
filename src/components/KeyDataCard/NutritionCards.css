@@ -1,0 +1,12 @@
+.nutrition-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  height: 100%;
+}
+
+@media (max-width: 1024px) and (max-height: 780px) {
+  .nutrition-cards {
+    gap: 15px;
+  }
+}

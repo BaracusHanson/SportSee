@@ -1,0 +1,32 @@
+:root {
+  --sidebar-width: 117px;
+  --header-height: 91px;
+}
+
+@media (max-width: 1024px) and (max-height: 780px) {
+  :root {
+    --sidebar-width: 90px;
+    --header-height: 70px;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  color: #282d30;
+  background: #fff;
+}
+
+h1,
+h2 {
+  font-weight: 500;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
