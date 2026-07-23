@@ -44,7 +44,7 @@ export class UserService {
   }
 }
 
-const USE_MOCK = import.meta.env.VITE_USE_MOCK === 'true'
+const USE_MOCK = import.meta.env.VITE_USE_MOCK === 'false'
 const dataSource = USE_MOCK ? new MockUserDataSource() : new ApiUserDataSource()
 const userService = new UserService(dataSource)
 
